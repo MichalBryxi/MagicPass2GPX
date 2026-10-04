@@ -2,7 +2,7 @@
 <gpx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="GPX RubyGem 1.2.0 -- http://dougfales.github.io/gpx/" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
     <name>Magic Pass.gpx</name>
-    <time>2026-09-27T19:57:53+00:00</time>
+    <time>2026-10-04T19:53:15+00:00</time>
     <bound minlat="90.0" minlon="180.0" maxlat="-90.0" maxlon="-180.0"/>
   </metadata>
   <wpt lat="46.6450653" lon="7.7350031">
@@ -278,7 +278,7 @@
   <wpt lat="46.7722619" lon="6.3505343">
     <name>Métabief, ❄️ </name>
     <desc>Métabief, Pontarlier, Doubs, Bourgogne-Franche-Comté, France métropolitaine, 25370, France</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.5489446" lon="7.0171352">
     <name>Moléson, ❄️ </name>
@@ -363,7 +363,7 @@
   <wpt lat="46.0938913" lon="7.9582333">
     <name>Saas-Almagell, ❄️ </name>
     <desc>Saas-Almagell, Visp, Valais/Wallis, 3905, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.107342" lon="7.9247055">
     <name>Saas-Fee, ❄️ </name>
@@ -383,7 +383,7 @@
   <wpt lat="47.0698929" lon="8.6476075">
     <name>Sattel-Hochstuckli, ❄️ </name>
     <desc>Sattel Hochstuckli, Sattel, Schwyz, 6417, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico02</sym>
+    <sym>z-ico13</sym>
   </wpt>
   <wpt lat="47.0364334" lon="7.4019812">
     <name>Schwanden, ❄️ </name>
@@ -423,7 +423,7 @@
   <wpt lat="46.3910383" lon="6.6989377">
     <name>Thollon-les-Mémises, ❄️ </name>
     <desc>Thollon-les-Mémises, Thonon-les-Bains, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74500, France</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="47.223677" lon="7.1030216">
     <name>Tramelan, ❄️ </name>
