@@ -2,7 +2,7 @@
 <gpx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="GPX RubyGem 1.2.2 -- http://dougfales.github.io/gpx/" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
     <name>Magic Pass.gpx</name>
-    <time>2026-12-01T06:34:04+00:00</time>
+    <time>2026-12-01T06:47:21+00:00</time>
     <bound minlat="90.0" minlon="180.0" maxlat="-90.0" maxlon="-180.0"/>
   </metadata>
   <wpt lat="46.6450653" lon="7.7350031">
@@ -28,6 +28,11 @@
   <wpt lat="46.7010066" lon="7.770274">
     <name>Beatenberg-Hohwald, ❄️ 0/5 km</name>
     <desc>Beatenberg-Niederhorn-Hohwald, Beatenberg, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, Schweiz/Suisse/Svizzera/Svizra</desc>
+    <sym>z-ico02</sym>
+  </wpt>
+  <wpt lat="46.4721619" lon="7.288748">
+    <name>Bergbahnen Gstaad, ❄️ 0/173 km</name>
+    <desc>Gstaad, Saanen, Verwaltungskreis Obersimmental-Saanen, Verwaltungsregion Oberland, Bern/Berne, 3780, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.3607868" lon="6.6753169">
@@ -90,9 +95,9 @@
     <desc>Evolène, Hérens, Valais/Wallis, 1983, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
-  <wpt lat="46.3218031" lon="6.6147146">
+  <wpt lat="46.085784" lon="7.5191144">
     <name>Espace Dent-Blanche (La Forclaz), ❄️ 0/5 km</name>
-    <desc>La Forclaz, Thonon-les-Bains, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74200, France</desc>
+    <desc>La Forclaz, Evolène, Hérens, Valais/Wallis, 1983, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.6300064" lon="7.7067758">
@@ -105,9 +110,9 @@
     <desc>Gantrisch Gurnigel, Rüeggisberg, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
-  <wpt lat="46.337787" lon="7.229866">
+  <wpt lat="46.3542396" lon="7.2054783">
     <name>Glacier 3000, ❄️ 12/31 km</name>
-    <desc>Glacier 3000, Gsteig, Verwaltungskreis Obersimmental-Saanen, Verwaltungsregion Oberland, Bern/Berne, Schweiz/Suisse/Svizzera/Svizra</desc>
+    <desc>Glacier 3000, 253, Route du Pillon, Ormont-Dessus, District d'Aigle, Vaud, 1865, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico13</sym>
   </wpt>
   <wpt lat="47.2296201" lon="7.3836338">
@@ -175,9 +180,9 @@
     <desc>Jeizinen, Engersch, Gampel-Bratsch, Leuk, Valais/Wallis, 3957, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
-  <wpt lat="44.9312226" lon="26.0756648">
+  <wpt lat="46.4256492" lon="6.0995546">
     <name>Jura-sur-Léman (Transfrontalier), ❄️ 0/0 km</name>
-    <desc>Transfrontalier, Strada Pompelor, Petrotrans - Stația de pompare Ploiești Est, Teleajen, Ploiești, Prahova, 100411, România</desc>
+    <desc>La Dôle, Gingins, District de Nyon, Vaud, 1276, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.5836472" lon="7.7269443">
@@ -220,6 +225,11 @@
     <desc>Les Marécottes, Salvan, Saint-Maurice, Valais/Wallis, 1923, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
+  <wpt lat="46.3989758" lon="7.1026303">
+    <name>Les Mosses-La Lécherette, ❄️ 0/40 km</name>
+    <desc>Col des Mosses, Ormont-Dessous, District d'Aigle, Vaud, 1862, Schweiz/Suisse/Svizzera/Svizra</desc>
+    <sym>z-ico02</sym>
+  </wpt>
   <wpt lat="46.5220308" lon="6.9465972">
     <name>Les Paccots, ❄️ 0/15 km</name>
     <desc>Les Paccots, Châtel-Saint-Denis, District de la Veveyse, Fribourg/Freiburg, 1619, Schweiz/Suisse/Svizzera/Svizra</desc>
@@ -230,9 +240,9 @@
     <desc>Les Pléiades, Blonay - Saint-Légier, District de la Riviera-Pays-d’Enhaut, Vaud, 1807, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
-  <wpt lat="45.5328082" lon="-60.9610429">
+  <wpt lat="47.0720717" lon="6.3989624">
     <name>Les Rochers - de - Naye, ❄️ 0/8 km</name>
-    <desc>Les Rochers, Pondville South, Municipality of the County of Richmond, Richmond County, Nova Scotia, B0E 2L0, Canada</desc>
+    <desc>Les Rochers, Arc-sous-Cicon, Pontarlier, Doubs, Bourgogne-Franche-Comté, France métropolitaine, 25520, France</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.3793158" lon="7.6267416">
@@ -375,19 +385,19 @@
     <desc>Saint-Cergue, District de Nyon, Vaud, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
-  <wpt lat="42.0238512" lon="13.7507751">
+  <wpt lat="46.2497297" lon="8.1925267">
     <name>San Domenico, ❄️ 0/35 km</name>
-    <desc>San Domenico, Strada dei Parchi, Carrito, Ortona dei Marsi, L'Aquila, Abruzzo, Italia</desc>
+    <desc>San Domenico, Varzo, Verbano-Cusio-Ossola, Piemonte, Italia</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="47.0698929" lon="8.6476075">
     <name>Sattel-Hochstuckli, ❄️ 0/2 km</name>
     <desc>Sattel Hochstuckli, Sattel, Schwyz, 6417, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico02</sym>
+    <sym>z-ico13</sym>
   </wpt>
-  <wpt lat="47.0364334" lon="7.4019812">
+  <wpt lat="46.7381057" lon="7.7240291">
     <name>Schwanden, ❄️ 0/20 km</name>
-    <desc>Schwanden, Schüpfen, Verwaltungskreis Seeland, Verwaltungsregion Seeland, Bern/Berne, 3054, Schweiz/Suisse/Svizzera/Svizra</desc>
+    <desc>Schwanden, Sigriswil, Horrenbach-Buchen, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3657, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.6651365" lon="7.280644">
