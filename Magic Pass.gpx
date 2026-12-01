@@ -2,7 +2,7 @@
 <gpx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="GPX RubyGem 1.2.2 -- http://dougfales.github.io/gpx/" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
     <name>Magic Pass.gpx</name>
-    <time>2026-12-01T06:47:21+00:00</time>
+    <time>2026-12-01T06:55:45+00:00</time>
     <bound minlat="90.0" minlon="180.0" maxlat="-90.0" maxlon="-180.0"/>
   </metadata>
   <wpt lat="46.6450653" lon="7.7350031">
@@ -240,9 +240,9 @@
     <desc>Les Pléiades, Blonay - Saint-Légier, District de la Riviera-Pays-d’Enhaut, Vaud, 1807, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
-  <wpt lat="47.0720717" lon="6.3989624">
+  <wpt lat="46.4318192" lon="6.976051">
     <name>Les Rochers - de - Naye, ❄️ 0/8 km</name>
-    <desc>Les Rochers, Arc-sous-Cicon, Pontarlier, Doubs, Bourgogne-Franche-Comté, France métropolitaine, 25520, France</desc>
+    <desc>Rochers de Naye, Veytaux, District de la Riviera-Pays-d’Enhaut, Vaud, 1820, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.3793158" lon="7.6267416">
