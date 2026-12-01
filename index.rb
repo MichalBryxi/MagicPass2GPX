@@ -62,6 +62,8 @@ QUERY_OVERRIDES = {
   'Jura-sur-Léman (Transfrontalier)' => 'La Dôle',    # La Dôle (CH) / Tuffes (F) area
   'Les Mosses-La Lécherette'         => 'Col des Mosses', # plain "Les Mosses" hits a hamlet above Montreux
   'Bergbahnen Gstaad'                => 'Gstaad',
+  'Espace Dent-Blanche (La Forclaz)' => 'La Forclaz, Evolène', # not La Forclaz near Thonon (F)
+  'Les Rochers - de - Naye'          => 'Rochers de Naye', # geocode.maps.co returns "Les Rochers" near Pontarlier
   'Schwanden'                        => 'Schwanden, Sigriswil' # above Lake Thun, next to Wilerallmi
 }.freeze
 
@@ -71,11 +73,16 @@ def geocode(name, county)
   if (m = clean.match(/(.*)[\(-](.*)[\)-](.*)/))
     queries.concat(m.captures.map(&:strip))
   end
+  # Prefer a result in the station's canton/country, even if it comes from a
+  # later query; only fall back to an in-area result from elsewhere.
+  fallback = nil
   queries.uniq.each do |q|
-    res = geocode_string(q, county)
-    return res if res
+    results = geocode_string(q)
+    match = results.find { |r| matches_county?(r, county) }
+    return match if match
+    fallback ||= results.first
   end
-  nil
+  fallback
 end
 
 def in_bbox?(result)
@@ -92,8 +99,9 @@ def matches_county?(result, county)
   tokens.any? { |t| result['display_name'].to_s.include?(COUNTY_ALIASES.fetch(t, t)) }
 end
 
-def geocode_string(query_string, county = nil)
-  return nil if query_string.strip.empty?
+# Returns all in-area results for the query (possibly empty).
+def geocode_string(query_string)
+  return [] if query_string.strip.empty?
   sleep 1 # be gentle
   template = Addressable::Template.new(GEOCODE_TEMPLATE)
   uri = template.expand(query: {
@@ -103,11 +111,10 @@ def geocode_string(query_string, county = nil)
     bounded: 1,
     api_key: API_KEY
   })
-  results = JSON.parse(URI.open(uri).read).select { |r| in_bbox?(r) }
-  results.find { |r| matches_county?(r, county) } || results.first
+  JSON.parse(URI.open(uri).read).select { |r| in_bbox?(r) }
 rescue StandardError => e
   warn "Error geocoding '#{query_string}': #{e.message}"
-  nil
+  []
 end
 
 # -------- build GPX + GeoJSON --------

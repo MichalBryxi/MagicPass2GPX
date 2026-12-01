@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2] - 2026-12-01
+
+### Fixed
+
+- A geocoding result in the station's own canton/country now wins over results from elsewhere in the area, even if it comes from a later search term. geocode.maps.co had put Les Rochers-de-Naye near Pontarlier (F).
+- Added search terms for Les Rochers-de-Naye (→ Rochers de Naye) and Espace Dent-Blanche (La Forclaz) (→ La Forclaz, Evolène; it was placed near Thonon, F).
+
 ## [0.5.1] - 2026-12-01
 
 ### Fixed
