@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="GPX RubyGem 1.2.0 -- http://dougfales.github.io/gpx/" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<gpx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="GPX RubyGem 1.2.2 -- http://dougfales.github.io/gpx/" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
     <name>Magic Pass.gpx</name>
-    <time>2026-11-01T20:56:22+00:00</time>
+    <time>2026-12-01T06:34:04+00:00</time>
     <bound minlat="90.0" minlon="180.0" maxlat="-90.0" maxlon="-180.0"/>
   </metadata>
   <wpt lat="46.6450653" lon="7.7350031">
@@ -51,9 +51,9 @@
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.5961749" lon="7.1793056">
-    <name>Charmey, ❄️ 0/30 km</name>
+    <name>Charmey, ❄️ 0/29.2 km</name>
     <desc>Charmey, Val-de-Charmey, District de la Gruyère, Fribourg/Freiburg, 1637, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="47.0863653" lon="7.0041371">
     <name>Crêt-du-Puy, ❄️ 0/10 km</name>
@@ -106,19 +106,19 @@
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.337787" lon="7.229866">
-    <name>Glacier 3000, ❄️ 0/31 km</name>
+    <name>Glacier 3000, ❄️ 12/31 km</name>
     <desc>Glacier 3000, Gsteig, Verwaltungskreis Obersimmental-Saanen, Verwaltungsregion Oberland, Bern/Berne, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico02</sym>
+    <sym>z-ico13</sym>
   </wpt>
   <wpt lat="47.2296201" lon="7.3836338">
-    <name>Grenchenberg, ❄️ 0/1 km</name>
+    <name>Grenchenberg, ❄️ 0/0 km</name>
     <desc>Grenchenberg, Grenchen, Bezirk Lebern, Amtei Solothurn-Lebern, Région administrative du Jura bernois, Solothurn, 2540, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.1606579" lon="7.5961043">
-    <name>Grimentz-Zinal, ❄️ 0/115 km</name>
+    <name>Grimentz-Zinal, ❄️ 29/115 km</name>
     <desc>Zinal / Grimentz, Anniviers, Sierre, Valais/Wallis, 3961, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico02</sym>
+    <sym>z-ico13</sym>
   </wpt>
   <wpt lat="46.57316" lon="7.4851984">
     <name>Grimmialp, ❄️ 0/10 km</name>
@@ -126,7 +126,7 @@
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.225128" lon="7.9027064">
-    <name>Gspon, ❄️ 0/5 km</name>
+    <name>Gspon, ❄️ 0/0 km</name>
     <desc>Gspon, Staldenried, Visp, Valais/Wallis, 3933, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
@@ -163,17 +163,17 @@
   <wpt lat="46.6113953" lon="7.2761312">
     <name>Jaun, ❄️ 0/25 km</name>
     <desc>Jaun, District de la Gruyère, Fribourg/Freiburg, 1656, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.5921588" lon="7.3390803">
-    <name>Jaunpass, ❄️ 0/6 km</name>
+    <name>Jaunpass, ❄️ 3/6 km</name>
     <desc>Jaunpass, Boltigen, Verwaltungskreis Obersimmental-Saanen, Verwaltungsregion Oberland, Bern/Berne, 3766, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.3271175" lon="7.7233899">
-    <name>Jeizinen, ❄️ 0/6 km</name>
+    <name>Jeizinen, ❄️ 0/0 km</name>
     <desc>Jeizinen, Engersch, Gampel-Bratsch, Leuk, Valais/Wallis, 3957, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="44.9312226" lon="26.0756648">
     <name>Jura-sur-Léman (Transfrontalier), ❄️ 0/0 km</name>
@@ -188,12 +188,12 @@
   <wpt lat="46.930401" lon="8.4790604">
     <name>Klewenalp-Stockhütte, ❄️ 0/22 km</name>
     <desc>Klewenalp - Stockhütte, Beckenried, Nidwalden, 6375, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.6760352" lon="7.1839627">
     <name>La Berra, ❄️ 0/20 km</name>
     <desc>La Berra, La Roche, District de la Gruyère, Fribourg/Freiburg, 1654, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.4131389" lon="7.7764321">
     <name>Lauchernalp, ❄️ 0/40 km</name>
@@ -213,7 +213,7 @@
   <wpt lat="46.2490275" lon="6.473611">
     <name>Les Habères, ❄️ 0/15 km</name>
     <desc>Les Habères, Place des Habères, Chez Berthet, Habère-Poche, Thonon-les-Bains, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74420, France</desc>
-    <sym>z-ico20</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.1129171" lon="7.0090229">
     <name>Les Marécottes, ❄️ 0/27 km</name>
@@ -238,10 +238,10 @@
   <wpt lat="46.3793158" lon="7.6267416">
     <name>Leukerbad (Torrent &amp; Gemmi), ❄️ 0/50 km</name>
     <desc>Leukerbad, Leuk, Valais/Wallis, 3954, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.3438701" lon="7.0148403">
-    <name>Leysin, ❄️ 0/60 km</name>
+    <name>Leysin, ❄️ 0/59 km</name>
     <desc>Leysin, District d'Aigle, Vaud, 1854, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
@@ -251,7 +251,7 @@
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.8345927" lon="7.9058214">
-    <name>Marbachegg, ❄️ 0/10 km</name>
+    <name>Marbachegg, ❄️ 0/8 km</name>
     <desc>Marbachegg, Escholzmatt-Marbach, Luzern, 6196, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico13</sym>
   </wpt>
@@ -268,7 +268,7 @@
   <wpt lat="46.7468975" lon="8.2194722">
     <name>Meiringen-Hasliberg, ❄️ 0/60 km</name>
     <desc>Meiringen-Hasliberg, Hasliberg Hohfluh, Hasliberg, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.7741051" lon="8.2695375">
     <name>Melchsee-Frutt, ❄️ 0/40 km</name>
@@ -276,7 +276,7 @@
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.7722619" lon="6.3505343">
-    <name>Métabief, ❄️ 0/0 km</name>
+    <name>Métabief, ❄️ 0/25.6 km</name>
     <desc>Métabief, Pontarlier, Doubs, Bourgogne-Franche-Comté, France métropolitaine, 25370, France</desc>
     <sym>z-ico02</sym>
   </wpt>
@@ -308,7 +308,7 @@
   <wpt lat="46.7117062" lon="7.7770938">
     <name>Niederhorn, ❄️ 0/9 km</name>
     <desc>Niederhorn, Sigriswil, Horrenbach-Buchen, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3803, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.7352425" lon="7.363129">
     <name>Ottenleue, ❄️ 0/5 km</name>
@@ -343,7 +343,7 @@
   <wpt lat="46.8752631" lon="6.5479361">
     <name>Robella Val-de-Travers, ❄️ 0/20 km</name>
     <desc>La Petite-Robella, Buttes, Val-de-Travers, Neuchâtel, 2115, Schweiz/Suisse/Svizzera/Svizra</desc>
-    <sym>z-ico13</sym>
+    <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.6401196" lon="7.4456496">
     <name>Rossberg, ❄️ 0/0 km</name>
@@ -366,7 +366,7 @@
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.107342" lon="7.9247055">
-    <name>Saas-Fee, ❄️ 24/100 km</name>
+    <name>Saas-Fee, ❄️ 35/100 km</name>
     <desc>Saas-Fee, Visp, Valais/Wallis, 3906, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico13</sym>
   </wpt>
@@ -461,7 +461,7 @@
     <sym>z-ico02</sym>
   </wpt>
   <wpt lat="46.7230814" lon="7.7408084">
-    <name>Wilerallmi, ❄️ 0/9 km</name>
+    <name>Wilerallmi, ❄️ 0/0 km</name>
     <desc>Wilerallmi, Wilerallmistrasse, Sigriswil, Horrenbach-Buchen, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3657, Schweiz/Suisse/Svizzera/Svizra</desc>
     <sym>z-ico02</sym>
   </wpt>
