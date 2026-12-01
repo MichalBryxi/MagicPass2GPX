@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
@@ -31,6 +31,9 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
+          # Newer runner images only ship the latest patch of each series,
+          # so an exact .ruby-version pin (e.g. 3.4.1) eventually 404s.
+          ruby-version: "3.4"
           bundler-cache: true
 
       - name: Create .env from GitHub Secrets
