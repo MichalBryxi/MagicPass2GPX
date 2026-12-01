@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1] - 2026-12-01
+
+### Fixed
+
+- Geocoding is now limited to CH/FR/IT within the Magic Pass area, and results outside it are rejected. Fixes Jura-sur-Léman (was in Romania), Les Rochers-de-Naye (Canada) and San Domenico (Abruzzo instead of Varzo).
+- Better search terms for stations whose names aren't place names: Jura-sur-Léman → La Dôle, Les Mosses-La Lécherette → Col des Mosses, Bergbahnen Gstaad → Gstaad, Schwanden → Schwanden (Sigriswil). All 95 stations are now placed.
+
 ## [0.5.0] - 2026-12-01
 
 ### Added

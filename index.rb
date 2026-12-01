@@ -49,26 +49,62 @@ places = station_divs.map do |station|
 end
 
 # -------- geocode helpers --------
+# All Magic Pass stations are in CH / FR / IT, roughly between Lake Geneva and
+# Central Switzerland. Results outside this box are wrong matches (e.g. a
+# "Les Rochers" in Canada), so we ask the API to stay inside it and also
+# double-check every result ourselves.
+COUNTRY_CODES = 'ch,fr,it'
+BBOX = { lat_min: 45.3, lat_max: 47.9, lon_min: 5.4, lon_max: 10.6 }.freeze
+
+# Station names that are brand names rather than places. The value is tried
+# as the first query; the regular fallback chain still runs after it.
+QUERY_OVERRIDES = {
+  'Jura-sur-Léman (Transfrontalier)' => 'La Dôle',    # La Dôle (CH) / Tuffes (F) area
+  'Les Mosses-La Lécherette'         => 'Col des Mosses', # plain "Les Mosses" hits a hamlet above Montreux
+  'Bergbahnen Gstaad'                => 'Gstaad',
+  'Schwanden'                        => 'Schwanden, Sigriswil' # above Lake Thun, next to Wilerallmi
+}.freeze
+
 def geocode(name, county)
-  parts = ["#{county}, #{name}", name]
-  if (m = name.match(/(.*)[\(-](.*)[\)-](.*)/))
-    parts.concat(m.captures.map(&:strip))
+  clean = name.gsub(/\s+-\s+/, '-') # "Les Rochers - de - Naye" -> "Les Rochers-de-Naye"
+  queries = [QUERY_OVERRIDES[name], "#{county}, #{clean}", clean].compact
+  if (m = clean.match(/(.*)[\(-](.*)[\)-](.*)/))
+    queries.concat(m.captures.map(&:strip))
   end
-  parts.each do |q|
-    res = geocode_string(q)
+  queries.uniq.each do |q|
+    res = geocode_string(q, county)
     return res if res
   end
   nil
 end
 
-def geocode_string(query_string)
+def in_bbox?(result)
+  lat = result['lat'].to_f
+  lon = result['lon'].to_f
+  lat.between?(BBOX[:lat_min], BBOX[:lat_max]) && lon.between?(BBOX[:lon_min], BBOX[:lon_max])
+end
+
+# Canton/country names as they appear in the API's display_name.
+COUNTY_ALIASES = { 'Italy' => 'Italia' }.freeze
+
+def matches_county?(result, county)
+  tokens = county.to_s.split('/').map(&:strip).reject(&:empty?)
+  tokens.any? { |t| result['display_name'].to_s.include?(COUNTY_ALIASES.fetch(t, t)) }
+end
+
+def geocode_string(query_string, county = nil)
   return nil if query_string.strip.empty?
   sleep 1 # be gentle
   template = Addressable::Template.new(GEOCODE_TEMPLATE)
-  uri = template.expand(query: { q: query_string, api_key: API_KEY })
-  response = URI.open(uri).read
-  json = JSON.parse(response)
-  json[0]
+  uri = template.expand(query: {
+    q: query_string,
+    countrycodes: COUNTRY_CODES,
+    viewbox: [BBOX[:lon_min], BBOX[:lat_max], BBOX[:lon_max], BBOX[:lat_min]].join(','),
+    bounded: 1,
+    api_key: API_KEY
+  })
+  results = JSON.parse(URI.open(uri).read).select { |r| in_bbox?(r) }
+  results.find { |r| matches_county?(r, county) } || results.first
 rescue StandardError => e
   warn "Error geocoding '#{query_string}': #{e.message}"
   nil

@@ -24,7 +24,8 @@ A full run takes a few minutes. `geocode_string` sleeps 1 s per API call to resp
 ## How it works
 
 - **Scraping** depends on Tailwind-style CSS class selectors (`STATION_CSS`, `COUNTY_CSS`, `STATUS_CSS`, `SNOW_CSS` at the top of `index.rb`). When magicpass.ch changes its markup, these are what break; symptoms are an empty or partial output. The snow value is the *second* `.font-bold` match inside the station block.
-- **Geocoding fallback chain** (`geocode`): it tries `"county, name"`, then `name`, then, if the name contains brackets or dashes, each captured fragment. The first non-empty result wins. Results can be wildly wrong: the current output puts "Jura-sur-Léman" in Romania and "Les Rochers - de - Naye" in Canada. There is no bounding box or country filter.
+- **Geocoding** (`geocode`): it tries `QUERY_OVERRIDES[name]` first, then `"county, name"`, then `name`, then, if the name contains brackets or dashes, each captured fragment. Requests are limited to CH/FR/IT and the `BBOX` around the Magic Pass area. Results are also filtered against `BBOX` in Ruby, because geocode.maps.co may not honour the Nominatim `viewbox`/`bounded` params. Within one response, a result whose `display_name` contains the station's canton or country wins. When a station lands in the wrong place, add a `QUERY_OVERRIDES` entry; the station's magicpass.ch page usually names the real village.
+- **Testing geocoding without an API key**: geocode.maps.co is backed by Nominatim, so a full run can go to public Nominatim through a `-r` preload that rewrites `URI.open` URLs (adding `format=json` and a User-Agent). Do this in a copy of the repo so the tracked outputs aren't overwritten.
 - **Status mapping**: the scraped status text (`Open` / `Closed` / `Partially`) is symbolized and looked up in `STATUS_ICONS` / `STATUS_COLORS`. Unknown statuses fall back to `unknown` / grey.
 
 ## CI / auto-refresh
