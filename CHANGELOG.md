@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.5.0] - 2026-12-01
+
+### Added
+
+- Weekly automated refresh via GitHub Actions (Sundays 19:00 Europe/Zurich), committing the updated GPX.
+- `Magic Pass.preview.geojson` with status-coloured markers, rendered as a map in the README.
+
+### Changed
+
+- Bumped all dependencies to latest: nokogiri 1.19, addressable 2.10, gpx 1.2.2, dotenv 3.2, csv 3.3.7, Bundler 4.1.
+- Gemfile constraints loosened to minor-level (`~> x.y`) so patch/minor updates need no Gemfile edits.
+
+### Removed
+
+- Legacy `Magic Pass.geojson` (no longer produced).
+
+### Fixed
+
+- Scheduled CI runs failing since 2026-11-08: `ubuntu-latest` (26.04) only ships the latest Ruby patch per series, so CI now uses Ruby `3.4` instead of the exact 3.4.1 pin.
+
 ## [0.4.2] - 2024-01-14
 
 ### Added

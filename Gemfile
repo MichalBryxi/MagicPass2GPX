@@ -2,14 +2,12 @@
 
 source "https://rubygems.org"
 
-# gem "rails"
+gem "nokogiri", "~> 1.19"
 
-gem "nokogiri", "~> 1.14"
+gem "addressable", "~> 2.10"
 
-gem "addressable", "~> 2.8"
+gem "gpx", "~> 1.2"
 
-gem "gpx", "~> 1.2.0"
+gem "dotenv", "~> 3.2"
 
-gem "dotenv", "~> 2.8.1"
-
-gem "csv", "~> 3.3.2"
+gem "csv", "~> 3.3"

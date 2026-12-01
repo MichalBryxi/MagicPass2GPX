@@ -1,32 +1,37 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.8.7)
-      public_suffix (>= 2.0.2, < 7.0)
-    csv (3.3.2)
-    dotenv (2.8.1)
-    gpx (1.2.0)
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
+    csv (3.3.7)
+    dotenv (3.2.0)
+    gpx (1.2.2)
+      csv
       nokogiri (~> 1.7)
       rake
-    nokogiri (1.18.1-aarch64-linux-gnu)
+    mini_portile2 (2.8.9)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    nokogiri (1.18.1-aarch64-linux-musl)
+    nokogiri (1.19.7-aarch64-linux-gnu)
       racc (~> 1.4)
-    nokogiri (1.18.1-arm-linux-gnu)
+    nokogiri (1.19.7-aarch64-linux-musl)
       racc (~> 1.4)
-    nokogiri (1.18.1-arm-linux-musl)
+    nokogiri (1.19.7-arm-linux-gnu)
       racc (~> 1.4)
-    nokogiri (1.18.1-arm64-darwin)
+    nokogiri (1.19.7-arm-linux-musl)
       racc (~> 1.4)
-    nokogiri (1.18.1-x86_64-darwin)
+    nokogiri (1.19.7-arm64-darwin)
       racc (~> 1.4)
-    nokogiri (1.18.1-x86_64-linux-gnu)
+    nokogiri (1.19.7-x86_64-darwin)
       racc (~> 1.4)
-    nokogiri (1.18.1-x86_64-linux-musl)
+    nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
-    public_suffix (6.0.1)
+    nokogiri (1.19.7-x86_64-linux-musl)
+      racc (~> 1.4)
+    public_suffix (7.1.0)
     racc (1.8.1)
-    rake (13.2.1)
+    rake (13.4.2)
 
 PLATFORMS
   aarch64-linux-gnu
@@ -39,11 +44,11 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  addressable (~> 2.8)
-  csv (~> 3.3.2)
-  dotenv (~> 2.8.1)
-  gpx (~> 1.2.0)
-  nokogiri (~> 1.14)
+  addressable (~> 2.10)
+  csv (~> 3.3)
+  dotenv (~> 3.2)
+  gpx (~> 1.2)
+  nokogiri (~> 1.19)
 
 BUNDLED WITH
-   2.6.2
+  4.1.1
